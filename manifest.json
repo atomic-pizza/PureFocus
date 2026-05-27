@@ -1,0 +1,15 @@
+{
+  "name": "PureFocus",
+  "short_name": "PureFocus",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "icons/purefocus.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
